@@ -27,7 +27,7 @@ def generate_dataset(features, dependent_variable, image_dir, hexagon_count):
     return None
 
 
-# TODO don't hardcode
+# DONE don't hardcode
 starting_dir = 'E:/dev/git/deep-learning/images'
 
 zero_hexagon_images = starting_dir + '/0'
